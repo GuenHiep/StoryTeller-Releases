@@ -1,18 +1,18 @@
-# StoryTeller
+# StoryTeller (Windows)
 
-StoryTeller là ứng dụng Windows tạo và đăng truyện nhiều tập bằng AI. Mỗi bộ có 5 tập và một ảnh bìa chung. App lưu từng tập lên Google Drive và đăng đầy đủ trên web đọc truyện chạy trên máy. Google Sheets nhận tên truyện, đoạn mở đầu và link đọc tiếp.
+Kênh phát hành chính thức ứng dụng **StoryTeller** cho Windows (chạy trực tiếp, không cần cài Python).
 
-## Bắt đầu
+## Tải và sử dụng nhanh
 
-1. Tải file .exe từ [GitHub Releases](https://github.com/GuenHiep/StoryTeller-Releases/releases/latest) và mở ứng dụng.
-2. Trong **Cài đặt**, nhập khóa Gemini API và thông tin kết nối Apps Script, Drive. Đăng nhập Gemini trong Chrome để tạo ảnh bìa.
-3. Bấm **Tạo truyện** để chọn ngôn ngữ và chủ đề. Bấm **Mở website truyện** để đọc kết quả.
+1. Vào mục [**Releases → Latest**](https://github.com/GuenHiep/StoryTeller-Releases/releases/latest) và tải tệp `StoryTeller-*.exe`.
+2. Lưu tệp vào một thư mục cố định có quyền ghi (ví dụ `D:\StoryTeller` — **không** đặt trong `C:\Program Files`).
+3. Bấm đúp để mở ứng dụng:
+   - Nếu Windows SmartScreen hiện cảnh báo lần đầu, bấm **More info → Run anyway**.
+4. Thiết lập lần đầu trong mục **Cài đặt**:
+   - Nhập **Khóa Apps Script** (nếu đồng bộ Google Drive / Google Sheets) và bấm **Lưu**.
+   - Bấm **Đổi khóa API** để nhập khóa Gemini API từ Google AI Studio.
+   - Bấm **Đăng nhập tạo bìa** để đăng nhập Google/Gemini trên Chrome 1 lần rồi đóng cửa sổ Chrome đó lại.
 
-Để cập nhật, nhập kho `GuenHiep/StoryTeller-Releases` trong **Cài đặt**, rồi bấm **Cập nhật ứng dụng**.
-
-## Công nghệ
-
-- **Python và Tkinter** cho ứng dụng Windows. **PyInstaller** đóng gói thành file .exe.
-- **Gemini API** viết truyện. **Playwright và Chrome** tạo ảnh bìa trong Gemini Web. **Pillow** xử lý ảnh.
-- **Google Apps Script, Drive và Sheets** lưu tệp và đồng bộ thông tin truyện.
-- **Python HTTP server, HTML, CSS và JavaScript** phục vụ web đọc truyện. **GitHub Releases** phân phối bản cập nhật.
+## Lưu ý
+- Yêu cầu máy đã cài sẵn **Google Chrome** để tạo ảnh bìa tự động.
+- Bấm **Tạo truyện** để bắt đầu, bấm **Mở website truyện** để xem thư viện đọc truyện tại máy và bấm **Thư mục truyện** để mở nhanh các tập đã lưu.
